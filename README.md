@@ -2,11 +2,10 @@
 输入.\venv\Scripts\activate以启动虚拟环境
 输入python main.py --web启动后端文件，弹出网页，终端上显示域名和端口号
 在网页上添加想要查找的网站RSS，再次打开终端启动虚拟环境，在启动后端之前
-输入# 5. 执行采集
-python main.py --collect
-
-# 6. 执行处理
-python main.py --process
+执行采集
+python main.py --collect   Python main.py——collect
+执行处理
+python main.py --process   Python main.py——process
 终端有显示
 如要删除情报原，则在打开后端之前输入python delete_sources.py
 或python delete_specific_sources.py
