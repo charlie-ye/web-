@@ -1,0 +1,52 @@
+database:
+  type: sqlite
+  sqlite:
+    path: ./data/intel.db
+  postgresql:
+    host: localhost
+    port: 5432
+    database: intel_platform
+    user: intel_user
+    password: ${DB_PASSWORD}
+
+sources:
+  - name: "即时新闻"
+    type: rss
+    url: "https://www.chinanews.com.cn/rss/scroll-news.xml"
+    interval: 3600
+    rating: B
+    enabled: true
+
+  - name: "少数派"
+    type: rss
+    url: "https://sspai.com/feed"
+    interval: 3600
+    rating: B
+    enabled: true
+
+  
+
+   
+processing:
+  entity_extraction:
+    enabled: true
+    model: zh_core_web_sm
+  summarization:
+    enabled: true
+    mode: extractive
+    extractive_sentences: 3
+  auto_tagging:
+    enabled: true
+    method: keyword
+    keyword_file: ./data/keywords.txt
+  confidence_scoring:
+    enabled: true
+
+output:
+  markdown_dir: ./output/markdown
+  obsidian_dir: ~/Documents/Obsidian/Intel
+  min_confidence: 0.5
+
+logging:
+  level: INFO
+  file: ./logs/intel_platform.log

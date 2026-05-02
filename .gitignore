@@ -1,0 +1,21 @@
+# 数据库文件（不要传）
+*.db
+*.sqlite3
+data/*.db
+
+# Python 虚拟环境（大量无用文件）
+venv/
+env/
+.venv
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# IDE 配置（可选）
+.vscode/
+.idea/
+
+# 其他临时文件
+*.log
+*.tmp

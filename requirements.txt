@@ -1,0 +1,12 @@
+streamlit>=1.28.0
+sqlalchemy>=2.0.0
+pyyaml>=6.0
+spacy>=3.7.0
+trafilatura>=1.6.0
+feedparser>=6.0.0
+imaplib2>=3.0.0
+schedule>=1.2.0
+rich>=13.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
